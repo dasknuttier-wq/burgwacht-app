@@ -1,0 +1,22 @@
+{
+ "spiel": {
+  "v": 66,
+  "name": "066",
+  "datei": "Burgwacht-Test-066.apk",
+  "sha": "33312d7a001757654bedd83828ea63ea8fd63939669f62467eebcbe15ce6b348",
+  "mb": 20,
+  "neu": [
+   "Neuer Knopf 1x/2x: Spiel doppelt so schnell, jederzeit umschaltbar",
+   "Der Eimer-Mann erklärt dir das Spiel in Level 1",
+   "Neues, scharfes Glücksrad mit größeren Symbolen"
+  ]
+ },
+ "statistik": {
+  "v": 66,
+  "name": "066",
+  "datei": "Burgwacht-Statistik-066.apk",
+  "sha": "baa4a6c7ca2c11f05cf4db6004223d7744f01d385fb6c3e9306d5ccf5259ed90",
+  "mb": 1,
+  "stand": "0e044dee99dd23e333104482bb35cbde412823095f2e3b34556ca30395e92e12"
+ }
+}
